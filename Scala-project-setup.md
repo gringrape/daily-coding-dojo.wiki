@@ -1,4 +1,4 @@
-### new project
+### start project
 ScalaTest 템플릿 이용
 ```
 sbt new scala/scalatest-example.g8
