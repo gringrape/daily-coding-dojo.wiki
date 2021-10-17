@@ -1,4 +1,4 @@
-### start project
+### Start project
 ```bash
 npm init -y
 ```
